@@ -1,5 +1,3 @@
-# Files
-
 ## scripts
 - [upload_binding_db.py](../scripts/upload_binding_db.py) - script for uploading data from the binding_db database
 - [upload_biogrid.py](../scripts/upload_biogrid.py) - script for uploading data from the biogrid database
